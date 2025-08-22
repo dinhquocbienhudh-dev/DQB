@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; }
+.sidebar { background:#f8f9fa; height:100vh; width:250px; position:fixed; padding:20px; }
+.sidebar a { display:block; padding:10px; color:#333; text-decoration:none; }
+.sidebar a:hover { background:#e9ecef; }
+.main-content { margin-left:250px; padding:20px; }
+.chat-window { height:300px; overflow-y:auto; border:1px solid #ddd; padding:10px; margin-bottom:10px; }
+.chat-input { display:flex; gap:10px; }
+@media(max-width:768px){
+  .sidebar{width:100%;height:auto;position:relative;}
+  .main-content{margin-left:0;}
+}
